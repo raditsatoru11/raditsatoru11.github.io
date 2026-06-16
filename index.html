@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            color: #1a1a1a;
+        }
+        .foto-saya {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            flex-shrink: 0;
+            margin: 0;
+            border: 3px solid #111111;
+        }
+        .tentang-container {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin-top: 20px;
+        }
+        .tentang-teks {
+            flex: 1;
+        }
+        header {
+            background: #111111;
+            color: #ffffff;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        nav a {
+            color: #ffffff;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.3s ease;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: auto;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .project-card {
+            border: 1px solid #111111;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+            background-color: #ffffff;
+        }
+        a {
+            color: #111111;
+            font-weight: bold;
+        }
+        a:hover {
+            color: #555555;
+        }
+        footer {
+            background-color: #111111;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Halo, Saya Aditya Rahman Murtono</h1>
+        <nav>
+            <a href="#tentang">Tentang</a>
+            <a href="#proyek">Proyek</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <section id="tentang">
+        <h2>Tentang Saya</h2>
+        <div class="tentang-container">
+        <img src="Foto profil portofolio (contoh).jpeg" alt="Foto Profil Saya" class="foto-saya">
+        <div class="tentang-teks">
+        <p>Saya adalah seorang mahasiswa yang berfokus pada pengembangan perangkat lunak dan teknologi informasi. Dengan berbagai macam tantangan teknologi modern itu membuat saya ingin menguasai dalam hal teknologi,
+        dengan basic saya yang berasal dari jurusan TKJ pada saat di SMK Prestasi Prima tentunya ada dasar keahlian saya dalam bidang tersebut seperti Konfigurasi Server, Pengelolaan perangkat jaringan seperti Router dan Mikrotik
+        dan tentu saya senang untuk mempelajari hal-hal baru khusus nya yang berbasis teknologi.</p>
+        </div>
+    </div>
+    </section>
+
+    <section id="proyek">
+        <h2>Proyek Saya</h2>
+        
+        <div class="project-card">
+          <h3>Proyek 1: Konfigurasi Server</h3>
+            <p>Dari pengalaman saya saat melakukan pengerjaan Konfigurasi Server dengan menggunakan OS Debian, lalu kita harus mengatur IP Static
+            agar jaringan selalu tetap dan mudah di temukan klien, lalu konfigurasi layanan DHCP Server, DNS Server, Web Server dan SSH Server,
+            lalu melakukan pengujian dengan tes dari komputer klien melalui ping atau membuka browser tujuannya untuk memastikan yang di konfigurasi berjalan dengan normal.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Proyek 2: Pengelolaan Jaringan Router dan Mikrotik </h3>
+            <p>Dari pengalaman saya saat melakukan pengelolaan jaringan pada router dan mikrotik dengan pertama kita harus terhubung dengan sistem router,
+            saya waktu itu menggunakan Winbox ia menggunakan IP Address, lalu setelah berhasil membaca dan masuk yang harus di lakukan mengubah nama router dan membuat password
+            agar tidak mudah di bobol, lalu atur port yang mengarah ke internet menggunakan DHCP Client agar router otomatis mendapat IP, pada port yang mengarah ke komputer client
+            beri IP Static sebagai Gateway. Aktifkan fitur NAT Masquerade agar di jaringan lokal client bisa ikut akses internet dan aktifkan DHCP Server agar otomatis mendapatkan IP,
+            lalu atur bandwith dengan menggunakan Simple Queue untuk membatasi kecepatan internet client,
+            dan buat aturan di Firewall Filter untuk memblokir situs apa saja yang ingin di blokir/membatasi pada jam tertentu.</p>
+        </div>
+    </section>
+
+    <section id="kontak" style="margin-bottom: 60px;">
+        <h2>Kontak Saya</h2>
+        <p>Jika Anda tertarik untuk berkolaborasi atau memiliki pertanyaan, silakan hubungi saya melalui:</p>
+        <div class="kontak-wrapper">
+        <div class="kontak-item">
+            <strong>Email:</strong> 
+            <a href="mailto:emailanda@gmail.com">raditsatoru11@gmail.com</a>
+        </div>
+        <div class="kontak-item">
+            <strong>Telepon / WhatsApp:</strong> 
+            <a href="https://wa.me/6281296471520" target="_blank">+62 812-9647-1520</a>
+        </div>
+    </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ARM. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
